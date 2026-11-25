@@ -30,8 +30,15 @@
 
 ## Быстрый старт (Neo)
 
+
+### Github
 ```bash
 opkg update && opkg install curl && curl -Ls "https://ground-zerro.github.io/release/keenetic/install-neo.sh" | sh
+```
+
+### RU зеркло
+```bash
+opkg update && opkg install curl && curl -Ls "https://git.zerrolabs.org/Ground-Zerro/release/refs/heads/main/keenetic/install-neo-ru.sh" | sh
 ```
 
 > **Требования:** роутер Keenetic с прошивкой выше v4.3.6, установленный Entware.
